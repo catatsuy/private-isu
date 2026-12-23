@@ -12,7 +12,7 @@ GEM
     base64 (0.3.0)
     bigdecimal (4.1.4)
     connection_pool (3.0.3)
-    dalli (5.3.4)
+    dalli (5.5.1)
       logger
     logger (1.7.0)
     multi_json (1.21.2)
@@ -43,7 +43,7 @@ GEM
       rack-protection (= 4.2.2)
       sinatra (= 4.2.2)
       tilt (~> 2.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
 
 PLATFORMS
   aarch64-linux
